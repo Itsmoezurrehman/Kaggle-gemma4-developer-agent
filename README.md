@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Gemma 4 Developer Agent Competition: bronze medal" width="100%">
+  <img src="assets/banner_new.png" alt="Gemma 4 Developer Agent Competition: bronze medal" width="100%">
 </p>
 
 # Gemma 4 Developer Agent Competition:
@@ -21,7 +21,7 @@ Scoring runs offline on Kaggle hardware (4× NVIDIA L4 GPUs) with no internet ac
 | Period | September to December 2026 |
 | Team | Alpha 3 with 3 teammates  |
 
-<!-- <p align="center"><img src="assets/medal.jpg" alt="Kaggle Bronze Medalist" width="60%"></p> -->
+<p align="center"><img src="assets/medal.jpg" alt="Kaggle Bronze Medalist" width="60%"></p> -->
 
 ## What & How we worked on this competition:
 
