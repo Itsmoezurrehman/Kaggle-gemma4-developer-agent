@@ -16,7 +16,7 @@ Scoring runs offline on Kaggle hardware (4× NVIDIA L4 GPUs) with no internet ac
 | | |
 |---|---|
 | Medal | Bronze |
-| Final rank | 574 out of 7142 teams (Top 8%) |
+| Final rank | 573 out of 7142 teams (Top 8%) |
 | Boards entered | Main board (Gemma 4 31B) and the small-model bonus board (Gemma 4 E4B) |
 | Period | September to December 2026 |
 | Team | Alpha 3 with 3 teammates  |
